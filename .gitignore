@@ -1,0 +1,13 @@
+# Godot
+.godot/
+*.translation
+
+# Build output (the exported exe is ~106 MB; the site hosts NightRaid.zip)
+build/
+tools/
+
+# Vercel
+site/.vercel/
+
+# Downloadable archive (kept out of the source commit; hosted by Vercel)
+site/downloads/*.zip
