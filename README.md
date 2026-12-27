@@ -6,7 +6,7 @@
 
 فایل `build/NightRaid.exe` را اجرا کنید. به هیچ نصب دیگری نیاز ندارد.
 
-سایت معرفی و دانلود بازی در پوشه `site/` قرار دارد و روی Vercel منتشر شده است. فایل اجرایی بازی (NightRaid.exe) و نسخه فشرده آن (NightRaid.zip) در بخش Releases گیت‌هاب قرار دارند: https://github.com/ariannzsg-crypto/night-raid/releases
+سایت معرفی و دانلود بازی در پوشه `site/` قرار دارد و روی Vercel منتشر شده است: https://night-raid-alpha.vercel.app فایل اجرایی بازی (NightRaid.exe) و نسخه فشرده آن (NightRaid.zip) در بخش Releases گیت‌هاب قرار دارند: https://github.com/ariannzsg-crypto/night-raid/releases
 
 ساخت فایل اجرایی به‌صورت خودکار انجام می‌شود: با هر تگ `v*`، گردش کار `.github/workflows/build.yml` بازی را با Godot 4.8 می‌سازد و در Releases می‌گذارد.
 
